@@ -1,6 +1,5 @@
 
 
 
-<svg onload svg onload="javascript:javascript:alert(1)"></svg onload>
-![nc](https://user-images.githubusercontent.com/109459978/220914673-d8bbc668-2b0c-41f1-8597-97e3402c8ff6.svg)
 
+![hello](https://user-images.githubusercontent.com/109459978/220915824-faaccf48-961f-4341-96b1-a87dc89c6fa4.svg)
